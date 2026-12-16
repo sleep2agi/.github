@@ -1,6 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="sleep2agi — Open-source infrastructure for AI Agent orchestration" src="https://github.com/user-attachments/assets/6f3473fe-df4e-426f-b6d9-d1e1915c7f93" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sleep2agi/.github/main/profile/banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sleep2agi/.github/main/profile/banner-light.png" />
+  <img width="100%" alt="Sleep2AGI — Open-source infrastructure for multi-agent orchestration" src="https://raw.githubusercontent.com/sleep2agi/.github/main/profile/banner-light.png" />
+</picture>
 
 # sleep2agi
 
