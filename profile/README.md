@@ -32,26 +32,26 @@ Founded in **March 2026**, **Sleep2AGI** builds 100% open-source, local-first mu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🔌 BYO Subscriptions · 零抽成复用订阅</strong><br/>
-      Bring your existing Claude Code, Codex, OpenCode V2 (332+ providers), Google Antigravity & Grok accounts — zero API markup, zero vendor lock-in.<br/>
-      <sub>直接复用手头已有官方订阅与私有网关，零加价、零锁定。</sub>
+      <strong>🔌 BYO Subscriptions &amp; Org OKR Alignment · 零抽成订阅 + 目标自动对齐</strong><br/>
+      Bring your existing Claude Code, Codex, OpenCode V2 (332+ providers), Antigravity &amp; Grok accounts with zero markup. Cascading network &amp; department goals plus human member OKRs are auto-injected into every task by <code>agent-node</code>.<br/>
+      <sub>直接复用已有订阅零加价；全网/部门近期大目标与人类成员 OKR 原生对齐，接单自动注入上下文。</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>🏠 100% Local-First · 零第三方云中转</strong><br/>
-      Run CommHub on your own server or via the desktop app's 1-click built-in Hub. Your code, logs and context never touch a third-party relay.<br/>
-      <sub>私有自托管枢纽，代码上下文与调度链路全程留在自有网络。</sub>
+      <strong>🏠 Local Fast Path · <code>0600</code> 私有 IPC 与零上云直传</strong><br/>
+      Self-host CommHub or use the desktop 1-click built-in Hub. Same-machine <code>0600</code> private IPC delivers live thinking streams, direct huge-log reads, <code>&gt;12 MB</code> local file transfer &amp; open with zero Hub/S3 hop, and low-CPU instant sleep recovery.<br/>
+      <sub>完全自托管；同机 <code>0600</code> 私有 IPC 实时思考流、海量日志直读与 <code>&gt;12 MB</code> 大文件零上云直传直开，合盖断网秒级自愈。</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🔐 Zero-Plaintext Vault · 夜班也有铁护栏</strong><br/>
-      Scoped per-node secret injection with <code>memory_only</code> runtime delivery, instant revocation, <code>/btw</code> mid-turn steering & full audit trails.<br/>
-      <sub>零明文密钥金库按节点精准下发，支持随时吊销与中途插话纠偏。</sub>
+      <strong>🗺️ Studio War Room &amp; Live Voice Call · 全景作战室与语音直派</strong><br/>
+      Command 500+ digital teammates in Studio War Room (<code>F11</code> / <code>⌃⌘F</code> immersive fullscreen, foldable &amp; tablet wide layout), or start real-time two-way voice calls with live transcripts, interrupt/barge-in &amp; in-call direct dispatch.<br/>
+      <sub>全景作战室统筹 500+ 数字员工；与任意 Agent 实时双向语音通话、随时插话并通话内直接拍板派单。</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>📱 Cross-Machine Relay · 被窝里遥控军团</strong><br/>
-      Send one task from your phone (iOS App Store in 174 regions / Android / Desktop) and watch Linux, Mac & Windows agents hand off end-to-end.<br/>
-      <sub>手机一句话派活，跨机器自动接力，配 3D 军团拓扑与 Token 热力墙。</sub>
+      <strong>🔐 Zero-Plaintext Vault &amp; Cross-Machine Relay · 零明文金库 + 跨机接力</strong><br/>
+      Scoped per-node <code>memory_only</code> secret delivery, instant revocation, <code>/btw</code> mid-turn steering &amp; full audit trails. Dispatch from iOS (174 regions), Android or Desktop and watch Linux, Mac &amp; Windows agents relay end-to-end.<br/>
+      <sub>零明文密钥金库按节点下发与审计吊销；手机一句话派活，跨机器自动接力并回传结构化回执。</sub>
     </td>
   </tr>
 </table>
@@ -62,11 +62,11 @@ Founded in **March 2026**, **Sleep2AGI** builds 100% open-source, local-first mu
 
 | Project · 开源项目 | Highlights · 定位与核心亮点 |
 | :--- | :--- |
-| **[`agent-network`](https://github.com/sleep2agi/agent-network)**<br/>`Apache-2.0` | **Core Hub & Multi-Runtime Engine · 核心枢纽与多运行时引擎**<br/>CommHub server, `agent-node`, `anet` CLI; orchestrate Claude Code, Codex, OpenCode V2 (332+ providers), Antigravity & Grok; zero-plaintext Vault, `/btw`, scheduled tasks & Feishu/channel bridges. |
-| **[`agent-network-app`](https://github.com/sleep2agi/agent-network-app)**<br/>`MIT` | **All-Platform Native Client · 全端原生指挥台**<br/>macOS (Apple Silicon) / Windows x64 (Tauri 2) & iOS / Android (React Native / Expo; free on Apple App Store across 174 regions). Bundled local Hub + 1-Click Local Daemon, 6 instant inspector panels & direct log/file streaming. |
-| **[`agent-network-dashboard`](https://github.com/sleep2agi/agent-network-dashboard)**<br/>`Apache-2.0` | **Web Console & 3D Legion · Web 与 3D 军团大屏**<br/>Interactive 3D Legion (`/legion/3d`), 2D live topology, network-wide 30-day Token Inventory heatmap wall, requirements Kanban, Gantt/Calendar views & shared SkillHub. |
+| **[`agent-network`](https://github.com/sleep2agi/agent-network)**<br/>`Apache-2.0` | **Core Hub & Multi-Runtime Engine · 核心枢纽与多运行时引擎**<br/>CommHub server, `agent-node`, `anet` CLI; orchestrate Claude Code, Codex, OpenCode V2 (332+ providers), Antigravity & Grok; cascading org goals & human member OKR auto-alignment, `0600` local IPC fast path (`>12 MB` zero-cloud direct file transfer/open & low-CPU sleep recovery), zero-plaintext Vault, `/btw`, scheduled tasks & Feishu/channel bridges. |
+| **[`agent-network-app`](https://github.com/sleep2agi/agent-network-app)**<br/>`MIT` | **All-Platform Native Client · 全端原生指挥台**<br/>macOS (Apple Silicon) / Windows x64 (Tauri 2) & iOS / Android (React Native / Expo; free on Apple App Store across 174 regions). Bundled local Hub + 1-Click Local Daemon, **Studio War Room** (500+ agents, `F11` / `⌃⌘F` fullscreen, foldable/tablet wide layout), **real-time two-way voice calls & in-call dispatch**, dual quick-entry **human OKRs**, 6 instant inspector panels & local fast-path log/file access. |
+| **[`agent-network-dashboard`](https://github.com/sleep2agi/agent-network-dashboard)**<br/>`Apache-2.0` | **Web Console, Studio & 3D Legion · Web 控制台、作战室与 3D 军团大屏**<br/>Interactive **3D Legion (`/legion/3d`)**, **Studio panorama** & 2D live topology, network-wide 30-day **cache-aware Token Inventory** heatmap wall, requirements Kanban & task board, Gantt/Calendar views & shared SkillHub. |
 | **[`DeepSeek-Harness-Desktop`](https://github.com/sleep2agi/DeepSeek-Harness-Desktop)**<br/>`Open Source` | **DeepSeek Desktop Harness · DeepSeek 桌面工作台**<br/>Community desktop shell and agent execution workspace tailored for DeepSeek Harness (`dsh`) workflows. |
-| **[`anet.sh`](https://www.anet.sh)**<br/>`Docs & Portal` | **Official Docs & Downloads · 官方文档与一键下载站**<br/>Architecture guides, AI Driver quick start, and signed installers at **[anet.sh/download](https://www.anet.sh/download)**. |
+| **[`anet.sh`](https://www.anet.sh)**<br/>`Docs & Enterprise` | **Official Docs, Downloads & Enterprise · 官方文档、下载与企业私有化**<br/>Architecture guides, interactive tour, signed installers at **[anet.sh/download](https://www.anet.sh/download)**, and **[Enterprise Self-Hosting](https://www.anet.sh/en/enterprise)** · **[企业私有化与咨询](https://www.anet.sh/enterprise)**. |
 
 ---
 
@@ -109,6 +109,7 @@ anet hub start
 ## 🤝 Community & Security · 社区与安全
 
 - 🌐 **Website & Docs / 官网与文档**：[anet.sh](https://www.anet.sh) · [Quick Start / 快速开始](https://www.anet.sh/guide/getting-started) · [Download / 客户端下载](https://www.anet.sh/download)
+- 🏢 **Enterprise Self-Hosting / 企业私有化与咨询**：[Enterprise (EN)](https://www.anet.sh/en/enterprise) · [企业私有化与咨询 (中文)](https://www.anet.sh/enterprise)
 - 💬 **Discussions / 开源讨论**：[GitHub Discussions](https://github.com/orgs/sleep2agi/discussions)
 - 💚 **Community / 加入社群**：[anet.sh/community](https://www.anet.sh/community)
 - 🔒 **Security / 安全漏洞上报**：[Private Security Advisories](https://github.com/sleep2agi/agent-network/security/advisories/new)
